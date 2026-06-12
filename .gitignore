@@ -1,0 +1,7 @@
+*.orig
+.Rhistory
+.RData
+.Rproj.user/
+report_files/
+*.knit.md
+*.utf8.md
